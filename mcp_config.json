@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "shopsynch": { "serverUrl": "https://api.shopsynch.com/mcp" }
+  }
+}

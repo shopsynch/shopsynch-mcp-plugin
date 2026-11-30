@@ -1,0 +1,15 @@
+{
+  "name": "shopsynch",
+  "displayName": "ShopSynch",
+  "description": "Connect AI assistants to ShopSynch so merchants can work with products, orders, customers, inventory, payments and store analytics.",
+  "version": "1.0.0",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "What were my sales and top products this week?",
+    "Which products are low on stock?",
+    "Show orders that are unpaid or waiting to be fulfilled"
+  ],
+  "author": "Taoforge",
+  "homepage": "https://docs.shopsynch.com/mcp",
+  "repository": "https://github.com/shopsynch/shopsynch-mcp-plugin"
+}

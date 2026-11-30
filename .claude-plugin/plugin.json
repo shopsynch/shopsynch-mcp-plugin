@@ -1,0 +1,9 @@
+{
+  "name": "shopsynch",
+  "description": "Run your ShopSynch store from Claude: orders, products, inventory, customers, payments and analytics.",
+  "version": "1.0.0",
+  "author": { "name": "Taoforge", "url": "https://www.shopsynch.com" },
+  "homepage": "https://docs.shopsynch.com/mcp",
+  "repository": "https://github.com/shopsynch/shopsynch-mcp-plugin",
+  "license": "MIT"
+}
