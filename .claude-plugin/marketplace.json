@@ -1,0 +1,11 @@
+{
+  "name": "shopsynch",
+  "owner": { "name": "Taoforge", "url": "https://www.shopsynch.com" },
+  "plugins": [
+    {
+      "name": "shopsynch",
+      "source": "./",
+      "description": "Run your ShopSynch store from Claude: orders, products, inventory, customers, payments and analytics."
+    }
+  ]
+}

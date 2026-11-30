@@ -18,7 +18,7 @@ One repo that connects ShopSynch's hosted MCP server to Claude, Cursor, Codex an
 
 ## Test locally
 
-- Claude Code: `claude plugin install /path/to/shopsynch-mcp-plugin`
+- Claude Code: `/plugin marketplace add shopsynch/shopsynch-mcp-plugin`, then `/plugin install shopsynch@shopsynch`
 - Antigravity: symlink this folder to `~/.gemini/config/plugins/shopsynch/`
 
 ## Publish
